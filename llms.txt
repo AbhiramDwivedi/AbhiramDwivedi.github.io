@@ -1,0 +1,21 @@
+# Abhiram (Ram) Dwivedi
+
+> Interactive portfolio and engineering monograph of Abhiram (Ram) Dwivedi: 22+ years across platform architecture, distributed scale, and production agentic AI systems.
+
+The portfolio at https://author.agentic-engineering.work/ is a single-page app. A static summary of the same content is in the page HTML for clients that do not run JavaScript.
+
+## Profile
+
+- [Portfolio](https://author.agentic-engineering.work/): career timeline, case studies and engineering lab
+- [About the author (Agentic Engineering)](https://agentic-engineering.work/about/author/): short bio on the reference site
+
+## Work
+
+- [Agentic Engineering](https://agentic-engineering.work/): open-source engineering reference on building with agents
+- [Agentic Engineering newspaper](https://news.agentic-engineering.work/): automated nightly AI newspaper
+
+## Elsewhere
+
+- [GitHub](https://github.com/AbhiramDwivedi)
+- [LinkedIn](https://www.linkedin.com/in/ram-dwivedi/)
+- [Blog](https://dabblinginsoftware.blogspot.com)
